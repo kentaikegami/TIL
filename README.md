@@ -8,12 +8,20 @@ random_midi_generatorからfolk,random_midi_generater_editable1を作成
 SDDを調査。
 https://zenn.dev/beagle/articles/fd60745bc54de1
 
-現在の環境的にはspec kitが適合しそう
-https://github.com/github/spec-kit
+    現在の環境的にはspec kitが適合しそう
+    https://github.com/github/spec-kit
+
+AI DLCを調査
+https://qiita.com/ikeisuke/items/a42cf61b7d3b1a1715d3
+    結局コーディングができないと話にならないか
+
+
+
 
 # github
 ブランチへのfolk1を実施
 tilリポジトリを作成
+
 
 
 # babok
